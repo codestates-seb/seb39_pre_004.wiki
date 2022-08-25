@@ -1,3 +1,4 @@
+## 커밋 종류
 - `feat` : 새로운 기능 추가
 - `fix` : 버그 수정
 - `docs` : 문서 수정
@@ -7,6 +8,10 @@
 - `chore` : 빌드 업무, 패키지 매니저 수정
 - `design` : CSS 등 사용자 UI 디자인 변경
 
-**참고 자료**
+## 작성 예시
+- `커밋 종류`: `커밋 내용` `(#이슈번호)`
+- chore: 프론트엔드 초기 세팅 (#26)
+
+## 참고 자료
 - [Git 커밋 메시지 컨벤션](https://doublesprogramming.tistory.com/256)
 - [협업을 위한 git 커밋컨벤션 설정](https://overcome-the-limits.tistory.com/6)
