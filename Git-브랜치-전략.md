@@ -6,7 +6,7 @@
 
 ## 브랜치 네이밍 컨벤션
 - `feat`/`이슈번호`-`기능명` _ex) feat/48-login-ui_
-- `release`/`버전명` _ex) release/_
+- `release`/`버전명` _ex) release/ver1_
 
 ## PR Convention
 - PR 제목 : 이슈 제목과 동일하게 작성
